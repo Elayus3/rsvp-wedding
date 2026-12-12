@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna &amp; Marco – Wedding Invitation</title>
+<style>
+  :root { --bg:#faf6f1; --ink:#3a3028; --accent:#a47c5b; --card:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1e1a17; --ink:#efe6dc; --accent:#d1a981; --card:#2a2521; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family: Georgia, "Times New Roman", serif; text-align:center; line-height:1.6; }
+  header { padding:4rem 1rem 2rem; }
+  h1 { font-size:2.6rem; margin:.2rem 0; font-weight:normal; letter-spacing:.05em; }
+  .sub { color:var(--accent); text-transform:uppercase; letter-spacing:.2em; font-size:.85rem; }
+  section { max-width:640px; margin:0 auto; padding:1.5rem 1rem; }
+  .card { background:var(--card); border-radius:12px; padding:1.5rem; box-shadow:0 2px 10px rgba(0,0,0,.08); }
+  iframe { width:100%; height:820px; border:0; border-radius:8px; background:#fff; }
+  a { color:var(--accent); }
+  footer { padding:2rem; font-size:.85rem; opacity:.7; }
+</style>
+</head>
+<body>
+<header>
+  <div class="sub">We're getting married</div>
+  <h1>Anna &amp; Marco</h1>
+  <p>Saturday, 12 September 2027</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>The Details</h2>
+    <p><strong>Ceremony:</strong> 3:00 PM<br>
+       <strong>Place:</strong> Villa Example, Lugano<br>
+       <strong>Dinner &amp; dancing</strong> to follow</p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Will you join us?</h2>
+    <!-- Replace the src below with your Google Form embed link -->
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdMTgu3ng7Tn-wUh_hlLoY7zK8ASao_LQyyknMqyB5XDbB08w/viewform?embedded=true" width="640" height="697" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    <p><a href="https://docs.google.com/forms/d/e/YOUR_FORM_ID/viewform">Form not showing? Open it here.</a></p>
+  </div>
+</section>
+
+<footer>Please reply by 1 July 2027</footer>
+</body>
+</html>
